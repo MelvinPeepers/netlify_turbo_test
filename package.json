@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@types/node": "24.10.2",
+    "netlify-cli": "23.12.3",
+    "turbo": "2.6.3",
+    "typescript": "5.9.3"
+  },
+  "name": "f-156314",
+  "packageManager": "pnpm@10.25.0",
+  "private": true
+}
