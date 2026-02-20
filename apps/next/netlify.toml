@@ -1,5 +1,4 @@
 [build]
-  base = "."
   command = "pnpm exec turbo build --filter=f-156314-next"
   # publish relative to apps/next
   publish = ".next"
