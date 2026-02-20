@@ -1,7 +1,8 @@
 [build]
   base = "."
   command = "pnpm exec turbo build --filter=f-156314-next"
-  publish = "apps/next/.next/"
+  # publish relative to apps/next
+  publish = ".next"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
